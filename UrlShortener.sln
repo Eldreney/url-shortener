@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{D82C56D6-B2CD-F611-9E31-04638F7EC30E}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UrlShortener.Api", "UrlShortener.Api", "{96277D92-CD46-95C7-BA82-4487AB23543A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api", "Api\Api.csproj", "{18F313A9-317D-4A6C-B0C6-FC094E92D103}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UrlShortenerApi", "UrlShortener.Api\UrlShortenerApi.csproj", "{18F313A9-317D-4A6C-B0C6-FC094E92D103}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -34,6 +34,6 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{18F313A9-317D-4A6C-B0C6-FC094E92D103} = {D82C56D6-B2CD-F611-9E31-04638F7EC30E}
+		{18F313A9-317D-4A6C-B0C6-FC094E92D103} = {96277D92-CD46-95C7-BA82-4487AB23543A}
 	EndGlobalSection
 EndGlobal
